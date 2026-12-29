@@ -1,0 +1,10 @@
+{
+  "name": "Pakistani Sign Language Detector",
+  "description": "An interactive studio for Pakistani Sign Language (PSL) word detection, dictionary learning, and Python codebase export for the Kaggle PSL dataset.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
